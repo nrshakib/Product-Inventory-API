@@ -1,9 +1,9 @@
 venv/
-.env
 
-.vscode
 
 __pycache__/
 *.py[cod]
 
 db.sqlite3
+config.bat
+node_modules
